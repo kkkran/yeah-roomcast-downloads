@@ -1,36 +1,36 @@
 {
   "schema": 1,
   "android": {
-    "versionCode": 1261213001,
-    "versionName": "2.0.1213-beta",
-    "releaseNote": "首页、房间和个人中心焕新，优化播放控制、聊天与大屏布局，修复背景设置及会员订单状态显示问题。\n\n\n- Android 提供正式签名 APK。\n- iOS 提供未签名 IPA，安装前需自行签名。\n- 两个安装包均附 SHA-256 校验文件。\n",
-    "sizeBytes": 136393732,
-    "sha256": "f2d47f1b119ddab9ae2f80e73b1b1ce951f1b1d9d3f14061a5cab24149acff3b",
+    "versionCode": 1261216001,
+    "versionName": "2.0.1216-beta",
+    "releaseNote": "支持手机与电脑同时登录，新增扫码登录桌面端、登录设备管理和远程退出。修复部分 Android 设备表情显示不全的问题。\n\n\n- Android 提供正式签名 APK。\n- iOS 提供未签名 IPA，安装前需自行签名。\n- 两个安装包均附 SHA-256 校验文件。\n",
+    "sizeBytes": 143112188,
+    "sha256": "258232ea01f40ec1d1c3dbed780d31415739b8800808675a2c0da502b301e813",
     "sources": [
       {
         "name": "GitHub",
-        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261213001/Yeah-RoomCast-2.0.1213-beta.apk"
+        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261216001/Yeah-RoomCast-2.0.1216-beta.apk"
       },
       {
         "name": "gh-proxy.com",
-        "url": "https://gh-proxy.com/https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261213001/Yeah-RoomCast-2.0.1213-beta.apk"
+        "url": "https://gh-proxy.com/https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261216001/Yeah-RoomCast-2.0.1216-beta.apk"
       }
     ]
   },
   "ios": {
-    "versionCode": 1261213001,
-    "versionName": "2.0.1213-beta",
-    "releaseNote": "首页、房间和个人中心焕新，优化播放控制、聊天与大屏布局，修复背景设置及会员订单状态显示问题。\n\n\n- Android 提供正式签名 APK。\n- iOS 提供未签名 IPA，安装前需自行签名。\n- 两个安装包均附 SHA-256 校验文件。\n",
-    "sizeBytes": 33378054,
-    "sha256": "342a57443631c1a3bdc89cb80c7f368f6a83d54673568949b8a132305f911cd3",
+    "versionCode": 1261216001,
+    "versionName": "2.0.1216-beta",
+    "releaseNote": "支持手机与电脑同时登录，新增扫码登录桌面端、登录设备管理和远程退出。修复部分 Android 设备表情显示不全的问题。\n\n\n- Android 提供正式签名 APK。\n- iOS 提供未签名 IPA，安装前需自行签名。\n- 两个安装包均附 SHA-256 校验文件。\n",
+    "sizeBytes": 40416254,
+    "sha256": "a9c5dce1f7cb39c71bc350eb8d6575a809f6a61fe375ce864abe6ffb11bfb9f4",
     "sources": [
       {
         "name": "GitHub",
-        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261213001/Yeah-RoomCast-iOS-2.0.1213-beta-unsigned.ipa"
+        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261216001/Yeah-RoomCast-iOS-2.0.1216-beta-unsigned.ipa"
       },
       {
         "name": "gh-proxy.com",
-        "url": "https://gh-proxy.com/https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261213001/Yeah-RoomCast-iOS-2.0.1213-beta-unsigned.ipa"
+        "url": "https://gh-proxy.com/https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261216001/Yeah-RoomCast-iOS-2.0.1216-beta-unsigned.ipa"
       }
     ]
   }
