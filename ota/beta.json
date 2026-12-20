@@ -18,15 +18,15 @@
     ]
   },
   "ios": {
-    "versionCode": 1261219129,
-    "versionName": "2.0.1219-beta",
-    "releaseNote": "iOS 更新\n\n- 「我的网盘」支持绑定账号、浏览媒体库，优先使用本地缓存。\n- 不同账号的网盘配置和缓存独立保存。\n- 下载更新时显示实时进度和校验状态。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。",
-    "sizeBytes": 53557573,
-    "sha256": "7b31781faccaf19f43c8595d9d76d55f7668f2cb2d0789cee7bcdf132e8f890f",
+    "releaseNote": "iOS 更新\n\n- 优化房间切换片源的确认流程，取消或加载失败时保留原有播放。\n- 改善断线重连后的播放同步，减少旧片源回调对新视频的干扰。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。",
+    "sha256": "e3eaae507a599b225668ecb7b1e98865989ef3dd1e787ed94615319f012e355f",
+    "versionCode": 1261220001,
+    "versionName": "2.0.1220-beta",
+    "sizeBytes": 53562860,
     "sources": [
       {
         "name": "GitHub",
-        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261219129/Yeah-RoomCast-iOS-2.0.1219-beta-unsigned.ipa"
+        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261220001/Yeah-RoomCast-iOS-2.0.1220-beta-unsigned.ipa"
       }
     ]
   }
