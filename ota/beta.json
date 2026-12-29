@@ -18,15 +18,15 @@
     ]
   },
   "ios": {
-    "versionCode": 1261228001,
-    "versionName": "2.0.1228-beta",
-    "releaseNote": "iOS 更新\n\n- 新增消息中心，集中查看系统通知和未读消息。\n- 支持好友互动、私信和房间邀请，可设置离线提醒。\n- 新增消息静音、拉黑与举报功能。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。",
-    "sizeBytes": 56091972,
-    "sha256": "7eb37b99d63bd95bf550b9f6f75e949cb710bc4e6d80070d54f353702e5994b6",
+    "versionCode": 1261229001,
+    "versionName": "2.0.1229-beta",
+    "releaseNote": "iOS 更新\n\n- 修复新通知偶尔被误标为已读、切换页面后未读数回退的问题。\n- 优化私信同步，减少反复打开会话时的重复加载。\n- 搜索好友时，修改关键词或离开页面会取消旧请求。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。",
+    "sizeBytes": 56122519,
+    "sha256": "510ba2d55def7abfc89f6bfaec4746f7694c64f4b783237ea8c14e0778c24acf",
     "sources": [
       {
         "name": "GitHub",
-        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261228001/Yeah-RoomCast-iOS-2.0.1228-beta-unsigned.ipa"
+        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261229001/Yeah-RoomCast-iOS-2.0.1229-beta-unsigned.ipa"
       }
     ]
   }
