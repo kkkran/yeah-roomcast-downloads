@@ -18,15 +18,19 @@
     ]
   },
   "ios": {
-    "versionCode": 1261231001,
-    "versionName": "2.0.1231-beta",
-    "releaseNote": "iOS 更新（2.0.1231-beta）\n\n- 解除 Iroh P2P 中继硬拦截并预热房主节点，提升跨端（含桌面端房主）一起看与云盘共享连通率。\n- 优化冷启动皮肤与账号快照首帧水合，消除启动页缩边、主标签页切页及房间进出时的布局跳变。\n- 修复消息中心、私信、好友资料、隐私提醒、云盘媒体库与弹窗等页面首帧空态闪烁及键盘/表情面板切换抖动。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。",
-    "sizeBytes": 56175808,
-    "sha256": "d2f8effce0779359c19f074f20513f60e0b7d7548890d1e19686dd9abc56bdaa",
+    "versionCode": 1270102001,
+    "versionName": "2.0.0102-beta",
+    "releaseNote": "iOS 更新（2.0.0102-beta）\n\n- 播放时可切换音轨、选择字幕或关闭字幕。房主的选择会同步给支持该功能的成员，访客也可以单独调整。\n- 优化长时间播放时的链接续期和断线恢复，减少重新加载。\n- 修复快速切换视频时，上一部影片的音轨设置可能影响下一部的问题。\n\n本次仅提供 iOS 未签名 IPA，安装前需自行签名。附件包含 SHA-256 校验文件。\n",
+    "sizeBytes": 56378458,
+    "sha256": "3a55d59fab9a9a9fc8bf5545ecdebd85f17ef1c08a055e9befe6d5f1a0ac96c6",
     "sources": [
       {
         "name": "GitHub",
-        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1261231001/Yeah-RoomCast-iOS-2.0.1231-beta-unsigned.ipa"
+        "url": "https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1270102001/Yeah-RoomCast-iOS-2.0.0102-beta-unsigned.ipa"
+      },
+      {
+        "name": "gh-proxy.com",
+        "url": "https://gh-proxy.com/https://github.com/kkkran/yeah-roomcast-downloads/releases/download/android-1270102001/Yeah-RoomCast-iOS-2.0.0102-beta-unsigned.ipa"
       }
     ]
   }
